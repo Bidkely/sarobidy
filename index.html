@@ -1,222 +1,265 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mon Site Vitrine</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            color: #333;
-        }
-        
-        header {
-            background: #2c3e50;
-            color: white;
-            padding: 1rem 0;
-            position: fixed;
-            width: 100%;
-            top: 0;
-        }
-        
-        nav {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 0 20px;
-        }
-        
-        nav h1 {
-            font-size: 1.5rem;
-        }
-        
-        nav ul {
-            list-style: none;
-            display: flex;
-        }
-        
-        nav ul li {
-            margin-left: 20px;
-        }
-        
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-        }
-        
-        .hero {
-            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1920');
-            background-size: cover;
-            background-position: center;
-            height: 100vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            color: white;
-            padding: 0 20px;
-        }
-        
-        .hero h2 {
-            font-size: 3rem;
-            margin-bottom: 1rem;
-        }
-        
-        .hero p {
-            font-size: 1.2rem;
-            margin-bottom: 2rem;
-        }
-        
-        .btn {
-            background: #e74c3c;
-            color: white;
-            padding: 12px 30px;
-            text-decoration: none;
-            border-radius: 5px;
-            transition: background 0.3s;
-        }
-        
-        .btn:hover {
-            background: #c0392b;
-        }
-        
-        section {
-            padding: 80px 20px;
-            max-width: 1100px;
-            margin: 0 auto;
-        }
-        
-        .about {
-            text-align: center;
-        }
-        
-        .about h2, .services h2, .contact h2 {
-            font-size: 2rem;
-            margin-bottom: 1rem;
-        }
-        
-        .services-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 30px;
-            margin-top: 40px;
-        }
-        
-        .service-card {
-            background: #f4f4f4;
-            padding: 30px;
-            text-align: center;
-            border-radius: 10px;
-        }
-        
-        .service-card h3 {
-            margin-bottom: 15px;
-            color: #2c3e50;
-        }
-        
-        .contact {
-            text-align: center;
-            background: #f4f4f4;
-        }
-        
-        .contact form {
-            max-width: 600px;
-            margin: 30px auto;
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-        
-        .contact input, .contact textarea {
-            padding: 12px;
-            border: 1px solid #ddd;
-            border-radius: 5px;
-            font-size: 1rem;
-        }
-        
-        .contact button {
-            background: #2c3e50;
-            color: white;
-            padding: 12px;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-            font-size: 1rem;
-        }
-        
-        footer {
-            background: #2c3e50;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <title>Agence Volta — Studio Créatif</title>
 </head>
 <body>
-    <header>
-        <nav>
-            <h1>Mon Entreprise</h1>
-            <ul>
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#apropos">À propos</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
 
-    <section id="accueil" class="hero">
-        <h2>Bienvenue sur mon site</h2>
-        <p>Des solutions professionnelles pour vos projets</p>
-        <a href="#contact" class="btn">Contactez-nous</a>
+  <header>
+    <h1>VOLTA</h1>
+    <p><em>Studio de création numérique</em></p>
+    <nav>
+      <a href="#services">Services</a> |
+      <a href="#projets">Projets</a> |
+      <a href="#equipe">Équipe</a> |
+      <a href="#temoignages">Témoignages</a> |
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+
+    <section id="hero">
+      <h2>Nous concevons des expériences digitales mémorables</h2>
+      <p>Pour les marques ambitieuses qui veulent se démarquer dans un monde numérique en constante évolution.</p>
+      <p>
+        <a href="#contact">&#128233; Démarrer un projet</a>
+        &nbsp;&nbsp;
+        <a href="#projets">&#128269; Voir nos réalisations</a>
+      </p>
     </section>
 
-    <section id="apropos" class="about">
-        <h2>À propos de nous</h2>
-        <p>Nous sommes une entreprise passionnée par l'innovation et la qualité. Notre équipe s'engage à fournir des services exceptionnels pour répondre à tous vos besoins.</p>
+    <hr>
+
+    <section id="services">
+      <h2>Nos services</h2>
+
+      <h3>&#127912; Design d'interface (UI/UX)</h3>
+      <p>Conception centrée sur l'utilisateur, wireframes, prototypes interactifs et systèmes de design évolutifs.</p>
+
+      <h3>&#128187; Développement web</h3>
+      <p>Sites vitrine, applications web, e-commerce — du code propre, performant et accessible.</p>
+
+      <h3>&#127775; Identité visuelle</h3>
+      <p>Logotype, charte graphique, déclinaisons print et digitales pour une marque cohérente et reconnaissable.</p>
+
+      <h3>&#128200; Stratégie digitale</h3>
+      <p>Audit, conseil, SEO et accompagnement à long terme pour maximiser votre présence en ligne.</p>
     </section>
 
-    <section id="services" class="services">
-        <h2>Nos Services</h2>
-        <div class="services-grid">
-            <div class="service-card">
-                <h3>Conseil</h3>
-                <p>Des conseils personnalisés pour guider vos décisions stratégiques.</p>
-            </div>
-            <div class="service-card">
-                <h3>Développement</h3>
-                <p>Des solutions sur mesure pour vos projets techniques.</p>
-            </div>
-            <div class="service-card">
-                <h3>Support</h3>
-                <p>Un accompagnement continu pour assurer votre réussite.</p>
-            </div>
-        </div>
+    <hr>
+
+    <section id="projets">
+      <h2>Réalisations récentes</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <thead>
+          <tr>
+            <th>Projet</th>
+            <th>Client</th>
+            <th>Type</th>
+            <th>Année</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Refonte complète</td>
+            <td>Maison Leblanc</td>
+            <td>E-commerce</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>Application mobile</td>
+            <td>GreenTrack</td>
+            <td>UX / Prototype</td>
+            <td>2025</td>
+          </tr>
+          <tr>
+            <td>Identité de marque</td>
+            <td>Café Miral</td>
+            <td>Branding</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>Site institutionnel</td>
+            <td>Fondation Avenir</td>
+            <td>Site vitrine</td>
+            <td>2024</td>
+          </tr>
+          <tr>
+            <td>Campagne display</td>
+            <td>SportPlus</td>
+            <td>Stratégie digitale</td>
+            <td>2023</td>
+          </tr>
+        </tbody>
+      </table>
     </section>
 
-    <section id="contact" class="contact">
-        <h2>Contactez-nous</h2>
-        <p>N'hésitez pas à nous contacter pour toute demande</p>
-        <form>
-            <input type="text" placeholder="Votre nom" required>
-            <input type="email" placeholder="Votre email" required>
-            <textarea rows="5" placeholder="Votre message" required></textarea>
-            <button type="submit">Envoyer</button>
-        </form>
+    <hr>
+
+    <section id="equipe">
+      <h2>L'équipe</h2>
+
+      <dl>
+        <dt><strong>Camille Aubert</strong> &mdash; Directrice artistique</dt>
+        <dd>10 ans d'expérience en design de marque. Anciennement chez TBWA et Ogilvy Paris.</dd>
+
+        <dt><strong>Marcus Dieng</strong> &mdash; Développeur senior</dt>
+        <dd>Spécialisé en React, Next.js et performance web. Contributeur open source actif.</dd>
+
+        <dt><strong>Léa Moreau</strong> &mdash; Stratège digitale</dt>
+        <dd>Experte en SEO, analytics et acquisition. Certifiée Google et HubSpot.</dd>
+
+        <dt><strong>Julien Karr</strong> &mdash; Designer UX</dt>
+        <dd>Passionné par l'accessibilité et les interfaces inclusives. Formé à l'École des Gobelins.</dd>
+      </dl>
     </section>
 
-    <footer>
-        <p>&copy; 2024 Mon Entreprise. Tous droits réservés.</p>
-    </footer>
+    <hr>
+
+    <section id="temoignages">
+      <h2>Ce que disent nos clients</h2>
+
+      <blockquote>
+        <p>« Volta a transformé notre présence en ligne en quelques semaines. Le résultat dépasse toutes nos attentes. »</p>
+        <footer>&mdash; <cite>Sophie V., fondatrice de Maison Leblanc</cite></footer>
+      </blockquote>
+
+      <blockquote>
+        <p>« Une équipe à l'écoute, réactive et très professionnelle. Je recommande sans la moindre hésitation. »</p>
+        <footer>&mdash; <cite>Romain T., directeur de GreenTrack</cite></footer>
+      </blockquote>
+
+      <blockquote>
+        <p>« Grâce à Volta, notre identité visuelle est enfin à la hauteur de notre ambition. Merci à toute l'équipe ! »</p>
+        <footer>&mdash; <cite>Nadia F., gérante du Café Miral</cite></footer>
+      </blockquote>
+    </section>
+
+    <hr>
+
+    <section id="faq">
+      <h2>Questions fréquentes</h2>
+
+      <details>
+        <summary>Combien coûte un site vitrine ?</summary>
+        <p>Nos tarifs démarrent à partir de 2 000 € pour un site vitrine simple. Le prix varie selon la complexité, le nombre de pages et les fonctionnalités souhaitées. Contactez-nous pour un devis personnalisé.</p>
+      </details>
+
+      <details>
+        <summary>Quel est le délai moyen de réalisation ?</summary>
+        <p>Pour un site vitrine standard, comptez entre 4 et 8 semaines. Ce délai inclut les phases de conception, développement, tests et mise en ligne.</p>
+      </details>
+
+      <details>
+        <summary>Proposez-vous une maintenance après livraison ?</summary>
+        <p>Oui, nous proposons des contrats de maintenance mensuelle comprenant les mises à jour de sécurité, les sauvegardes et le support technique.</p>
+      </details>
+
+      <details>
+        <summary>Travaillez-vous avec des clients hors de France ?</summary>
+        <p>Absolument. Nous collaborons avec des clients en Europe, en Afrique et au Canada. Toutes nos réunions peuvent se tenir en visioconférence.</p>
+      </details>
+    </section>
+
+    <hr>
+
+    <section id="contact">
+      <h2>Nous contacter</h2>
+
+      <address>
+        <strong>Agence Volta</strong><br>
+        12 rue du Faubourg Saint-Antoine<br>
+        75011 Paris, France<br>
+        <br>
+        &#128222; <a href="tel:+33140001234">+33 1 40 00 12 34</a><br>
+        &#128233; <a href="mailto:bonjour@agencevolta.fr">bonjour@agencevolta.fr</a>
+      </address>
+
+      <br>
+
+      <form action="mailto:bonjour@agencevolta.fr" method="post" enctype="text/plain">
+        <fieldset>
+          <legend><strong>Formulaire de contact</strong></legend>
+
+          <p>
+            <label for="nom">Nom complet :</label><br>
+            <input type="text" id="nom" name="nom" size="35" placeholder="Marie Dupont" required>
+          </p>
+
+          <p>
+            <label for="email">Adresse e-mail :</label><br>
+            <input type="email" id="email" name="email" size="35" placeholder="marie@exemple.fr" required>
+          </p>
+
+          <p>
+            <label for="telephone">Téléphone (optionnel) :</label><br>
+            <input type="tel" id="telephone" name="telephone" size="35" placeholder="+33 6 00 00 00 00">
+          </p>
+
+          <p>
+            <label for="sujet">Sujet :</label><br>
+            <select id="sujet" name="sujet">
+              <option>Demande de devis</option>
+              <option>Design d'interface</option>
+              <option>Développement web</option>
+              <option>Identité visuelle</option>
+              <option>Stratégie digitale</option>
+              <option>Partenariat</option>
+              <option>Autre</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="budget">Budget estimé :</label><br>
+            <select id="budget" name="budget">
+              <option>Moins de 2 000 €</option>
+              <option>2 000 € – 5 000 €</option>
+              <option>5 000 € – 10 000 €</option>
+              <option>Plus de 10 000 €</option>
+              <option>À définir</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="message">Message :</label><br>
+            <textarea id="message" name="message" rows="6" cols="40" placeholder="Décrivez votre projet en quelques lignes..."></textarea>
+          </p>
+
+          <p>
+            <input type="checkbox" id="rgpd" name="rgpd" required>
+            <label for="rgpd">J'accepte que mes données soient utilisées pour traiter ma demande.</label>
+          </p>
+
+          <p>
+            <input type="submit" value="Envoyer le message">
+            &nbsp;
+            <input type="reset" value="Réinitialiser">
+          </p>
+        </fieldset>
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>
+      &copy; 2025 <strong>Agence Volta</strong> &mdash; Tous droits réservés.
+    </p>
+    <nav>
+      <a href="#">Mentions légales</a> |
+      <a href="#">Politique de confidentialité</a> |
+      <a href="#">Plan du site</a>
+    </nav>
+    <p><small>Site réalisé en HTML pur &mdash; sans CSS, sans JavaScript.</small></p>
+  </footer>
+
 </body>
 </html>

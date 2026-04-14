@@ -1,0 +1,209 @@
+/* --- Variables & Reset --- */
+:root {
+  --primary: #000000;
+  --accent: #5e35b1;
+  --bg: #ffffff;
+  --text: #333333;
+  --light-grey: #f4f4f9;
+  --border: #eeeeee;
+  --font-main: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-main);
+  line-height: 1.6;
+  color: var(--text);
+  background-color: var(--bg);
+  padding: 0 20px;
+}
+
+/* --- Layout --- */
+header, main, section {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid var(--border);
+  margin: 4rem 0;
+}
+
+/* --- Header & Nav --- */
+header {
+  padding: 40px 0;
+  text-align: center;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  letter-spacing: 4px;
+  margin-bottom: 5px;
+}
+
+nav {
+  margin-top: 20px;
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: var(--primary);
+  margin: 0 10px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: var(--accent);
+}
+
+/* --- Hero Section --- */
+#hero {
+  padding: 80px 0;
+  text-align: center;
+}
+
+#hero h2 {
+  font-size: 3rem;
+  line-height: 1.2;
+  margin-bottom: 25px;
+}
+
+#hero p {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 35px;
+}
+
+#hero a {
+  display: inline-block;
+  padding: 15px 30px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.2s;
+}
+
+#hero a[href="#contact"] {
+  background: var(--primary);
+  color: white;
+}
+
+#hero a[href="#projets"] {
+  border: 2px solid var(--primary);
+  color: var(--primary);
+}
+
+#hero a:hover {
+  transform: translateY(-3px);
+}
+
+/* --- Services Grid --- */
+#services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+}
+
+#services h2 { grid-column: 1 / -1; margin-bottom: 20px; }
+
+#services h3 {
+  margin-top: 15px;
+  font-size: 1.1rem;
+}
+
+/* --- Table (Projets) --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  padding: 15px;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+th { background-color: var(--light-grey); }
+
+/* --- Equipe (DL) --- */
+#equipe dl {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 40px;
+}
+
+dt { font-size: 1.1rem; color: var(--accent); }
+dd { margin-bottom: 20px; color: #555; }
+
+/* --- Témoignages & FAQ --- */
+blockquote {
+  background: var(--light-grey);
+  padding: 30px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+details {
+  background: white;
+  border: 1px solid var(--border);
+  padding: 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+summary {
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* --- Contact & Form --- */
+#contact {
+  padding-bottom: 100px;
+}
+
+form {
+  background: var(--light-grey);
+  padding: 30px;
+  border-radius: 10px;
+}
+
+fieldset { border: none; }
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 20px 0;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type="submit"] {
+  background: var(--accent);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+input[type="submit"]:hover { opacity: 0.9; }
+
+/* --- Responsive --- */
+@media (max-width: 600px) {
+  #hero h2 { font-size: 2rem; }
+  nav a { display: block; margin: 10px 0; }
+}
